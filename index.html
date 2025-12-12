@@ -1,0 +1,764 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repostería Navideña | 500 Recetas para Emprender</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1223173746224218'); 
+    fbq('track', 'PageView');
+    </script>
+    <noscript>
+        <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=1223173746224218&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        /* Fuentes personalizadas */
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Open+Sans:wght@400;600&family=Great+Vibes&display=swap');
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            overflow-x: hidden;
+            background-color: #fcfbf9;
+        }
+        
+        h1, h2, h3, .font-heading {
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+
+        .bg-christmas-green-dark { background-color: #0f392b; }
+        .bg-christmas-green { background-color: #165B33; }
+        .text-christmas-green { color: #165B33; }
+        
+        .bg-christmas-red { background-color: #c92a2a; }
+        .text-christmas-red { color: #c92a2a; }
+        
+        .text-gold { color: #d4af37; }
+        .bg-gold { background-color: #d4af37; }
+        .border-gold { border-color: #d4af37; }
+
+        .candy-cane-border {
+            border-bottom: 8px solid transparent;
+            border-image: repeating-linear-gradient(45deg, #c92a2a, #c92a2a 10px, #ffffff 10px, #ffffff 20px, #165B33 20px, #165B33 30px, #ffffff 30px, #ffffff 40px) 10;
+        }
+        
+        .slider-container {
+            scroll-behavior: smooth;
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .slider-container::-webkit-scrollbar {
+            display: none;
+        }
+
+        .accordion-content {
+            transition: max-height 0.3s ease-out, opacity 0.3s ease-out;
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+        }
+        .accordion-content.active {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+
+    <!-- Header Navideño -->
+    <header class="bg-christmas-green-dark text-white shadow-lg py-4 sticky top-0 z-50 candy-cane-border">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-widest uppercase flex items-center gap-2">
+                <span class="text-2xl">🎄</span> INICIO | Repostería Navideña
+            </div>
+        </div>
+    </header>
+
+<!-- Hero Section estilo portada -->
+<section class="py-16 bg-white text-center">
+
+    <!-- TÍTULO estilo imagen -->
+    <h2 class="text-3xl md:text-4xl font-extrabold leading-tight mb-6 text-white">
+        <span class="text-[#0F392B] drop-shadow-md">¿Te imaginas</span>
+<span class="text-green-500 drop-shadow-md"> ganar dinero </span>
+<span class="text-[#0F392B] drop-shadow-md">desde casa mientras<br> preparas los</span>
+<span class="text-yellow-400 drop-shadow-md"> postres y dulces navideños </span>
+<span class="text-[#0F392B] drop-shadow-md">más deliciosos?</span>
+
+    </h2>
+
+    <!-- Imagen principal grande -->
+    <div class="mx-auto max-w-3xl mb-8">
+        <img src="1.jpg" alt="Recetas Navideñas" class="w-full h-auto object-contain">
+    </div>
+
+    <!-- Texto "Copias limitadas" -->
+    <p class="text-yellow-400 font-extrabold text-xl mb-6">
+        Copias limitadas
+    </p>
+
+    <!-- Botón (SE MANTIENE IGUAL) -->
+    <a href="https://go.hotmart.com/D103324367V?ap=940e" 
+       class="bg-christmas-red hover:bg-white hover:text-christmas-red text-white 
+              border-4 border-white ring-4 ring-green-900 font-extrabold py-4 px-10 
+              rounded-full text-xl shadow-[0_10px_20px_rgba(0,0,0,0.5)] 
+              transform hover:scale-105 transition duration-300 inline-block 
+              w-full md:w-auto">
+        🎅 ¡DESCARGAR AHORA!
+    </a>
+
+</section>
+
+  <!-- Historias de Éxito -->
+<section class="py-16 bg-white relative">
+    <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-red-500 via-green-500 to-red-500"></div>
+    
+    <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12 uppercase tracking-wide text-christmas-green-dark">
+            Historias de Éxito
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-[5px]">
+
+    <div class="bg-white p-2 rounded-lg shadow h-[420px] flex items-center justify-center">
+        <img src="exito1.jpeg" class="max-h-full max-w-full object-contain">
+    </div>
+
+    <div class="bg-white p-2 rounded-lg shadow h-[420px] flex items-center justify-center">
+        <img src="exito2.jpeg" class="max-h-full max-w-full object-contain">
+    </div>
+
+    <div class="bg-white p-2 rounded-lg shadow h-[420px] flex items-center justify-center">
+        <img src="exito3.png" class="max-h-full max-w-full object-contain">
+    </div>
+
+</div>
+
+
+</section>
+
+
+    <!-- Beneficios Lista -->
+<section class="py-20 bg-gradient-to-b from-red-50 to-white">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <div class="bg-white p-10 rounded-2xl shadow-xl border border-red-100 relative overflow-hidden">
+
+            <!-- Decoración esquinera -->
+            <div class="absolute top-0 right-0 w-20 h-20 bg-christmas-green rotate-45 translate-x-1/3 -translate-y-1/3 shadow-lg"></div>
+
+            <ul class="space-y-8 relative z-10">
+                <li class="flex items-start">
+                    <span class="text-christmas-green mr-4 text-2xl drop-shadow-sm">🎄</span>
+                    <div><strong class="text-christmas-red text-lg">Gana dinero desde casa:</strong> Emprende tu propio negocio de repostería y genera ingresos durante la temporada navideña.</div>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-christmas-green mr-4 text-2xl drop-shadow-sm">🎄</span>
+                    <div><strong class="text-christmas-red text-lg">Aprende fácilmente:</strong> Recetas explicadas paso a paso, perfectas para principiantes y expertas.</div>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-christmas-green mr-4 text-2xl drop-shadow-sm">🎄</span>
+                    <div><strong class="text-christmas-red text-lg">Variedad de productos:</strong> Ofrece a tus clientes desde galletas hasta pasteles navideños únicos.</div>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-christmas-green mr-4 text-2xl drop-shadow-sm">🎄</span>
+                    <div><strong class="text-christmas-red text-lg">Flexibilidad de horario:</strong> Trabaja a tu ritmo y desde la comodidad de tu hogar.</div>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-christmas-green mr-4 text-2xl drop-shadow-sm">🎄</span>
+                    <div><strong class="text-christmas-red text-lg">Recetas exclusivas:</strong> Crea postres irresistibles que te diferenciarán del resto.</div>
+                </li>
+                <li class="flex items-start">
+                    <span class="text-christmas-green mr-4 text-2xl drop-shadow-sm">🎄</span>
+                    <div><strong class="text-christmas-red text-lg">Acceso inmediato:</strong> Descarga instantánea y empieza a cocinar hoy mismo.</div>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+<!-- Qué Incluye -->
+<section class="py-20 bg-white">
+    <div class="container mx-auto px-4 max-w-5xl">
+
+        <h2 class="text-4xl font-extrabold text-center mb-16 text-christmas-green-dark drop-shadow-sm">
+            Beneficios: ¿Qué Incluye Nuestro Recetario?
+        </h2>
+
+        <div class="grid md:grid-cols-2 gap-14 items-center">
+
+            <!-- Lista -->
+            <div class="space-y-8">
+                <div class="flex items-center p-5 bg-green-50 rounded-xl border border-green-200 shadow-sm">
+                    <span class="text-5xl mr-4">🍪</span>
+                    <p class="text-lg leading-relaxed"><strong class="text-christmas-green">500 recetas exclusivas</strong> para repostería navideña: tortas, galletas, postres en vaso, panetones y más.</p>
+                </div>
+
+                <div class="flex items-center p-5 bg-red-50 rounded-xl border border-red-200 shadow-sm">
+                    <span class="text-5xl mr-4">☃️</span>
+                    <p class="text-lg leading-relaxed"><strong class="text-christmas-red">Paso a paso detallado:</strong> Ideal tanto para principiantes como para expertas.</p>
+                </div>
+
+                <div class="flex items-center p-5 bg-yellow-50 rounded-xl border border-yellow-300 shadow-sm">
+                    <span class="text-5xl mr-4">🎁</span>
+                    <p class="text-lg leading-relaxed"><strong class="text-yellow-700">Consejos para emprender:</strong> Aprende a fijar precios, costear y enamorar a tus clientes.</p>
+                </div>
+            </div>
+
+            <!-- Imagen -->
+            <div class="flex justify-center">
+                <div class="w-full max-w-sm border-4 border-double border-christmas-green rounded-2xl shadow-xl overflow-hidden transform hover:scale-105 transition-all duration-300">
+                    <img src="1.jpg" class="w-full h-full object-cover" alt="Contenido del recetario">
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+
+
+
+<!-- Imágenes Decorativas Mejoradas -->
+<div class="flex justify-center gap-8 my-20">
+
+    <div class="w-64 h-64 bg-white rounded-2xl overflow-hidden border-2 border-red-200 shadow-lg hover:scale-105 transition duration-300">
+        <img src="beneficio1.png" class="w-full h-full object-cover">
+    </div>
+
+    <div class="w-64 h-64 bg-white rounded-2xl overflow-hidden border-2 border-green-200 shadow-lg hover:scale-105 transition duration-300">
+        <img src="beneficio2.png" class="w-full h-full object-cover">
+    </div>
+
+</div>
+
+
+
+
+
+<!-- Más Beneficios -->
+<section class="pb-24">
+    <div class="text-center space-y-10 max-w-3xl mx-auto font-semibold text-xl">
+
+        <div class="space-y-2">
+            <p>✨ Gana dinero mientras haces lo que te apasiona.</p>
+            <div class="w-20 h-1 bg-gradient-to-r from-green-600 to-red-600 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="space-y-2">
+            <p>🏠 Trabaja desde casa y disfruta más tiempo libre.</p>
+            <div class="w-20 h-1 bg-gradient-to-r from-green-600 to-red-600 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="space-y-2">
+            <p>👨‍👩‍👧‍👦 Sorprende a tu familia con postres navideños irresistibles.</p>
+            <div class="w-20 h-1 bg-gradient-to-r from-green-600 to-red-600 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="space-y-2">
+            <p>📈 Crece tu emprendimiento con recetas que enamoran a tus clientes.</p>
+            <div class="w-20 h-1 bg-gradient-to-r from-green-600 to-red-600 mx-auto rounded-full"></div>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- Temario (Acordeón) - Fondo Verde Oscuro Navideño -->
+    <section class="py-16 bg-christmas-green-dark text-white relative overflow-hidden">
+        <div class="container mx-auto px-4 max-w-3xl relative z-10">
+            <h2 class="text-3xl font-bold text-center mb-4 text-gold font-heading tracking-wide">Temario de "Repostería Navideña"</h2>
+            <p class="text-center mb-10 text-gray-200 font-light">A través del siguiente contenido, estructurado paso a paso:</p>
+
+            <div class="space-y-4">
+                <!-- Item 1 -->
+                <div class="border border-green-700 rounded-lg bg-green-900 bg-opacity-60 backdrop-blur-sm">
+                    <button class="accordion-btn w-full px-6 py-4 text-left focus:outline-none flex justify-between items-center hover:bg-green-800 transition rounded-lg">
+                        <span class="font-bold text-lg text-white">📖 Índice e Introducción</span>
+                        <span class="transform transition-transform text-gold">▼</span>
+                    </button>
+                    <div class="accordion-content bg-green-950">
+                        <div class="px-6 py-4 text-gray-200 border-t border-green-800">
+                            <ul class="list-disc pl-5 space-y-2 marker:text-gold">
+                                <li>Mensaje de Bienvenida</li>
+                                <li>Breve Descripción del Ebook</li>
+                                <li>Consejos para una Repostería Navideña Exitosa</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="border border-green-700 rounded-lg bg-green-900 bg-opacity-60 backdrop-blur-sm">
+                    <button class="accordion-btn w-full px-6 py-4 text-left focus:outline-none flex justify-between items-center hover:bg-green-800 transition rounded-lg">
+                        <span class="font-bold text-lg text-white">🍪 Capítulo 1: Galletas Festivas</span>
+                        <span class="transform transition-transform text-gold">▼</span>
+                    </button>
+                    <div class="accordion-content bg-green-950">
+                        <div class="px-6 py-4 text-gray-200 border-t border-green-800">
+                            <ul class="list-disc pl-5 space-y-2 marker:text-gold">
+                                <li>Galletas de Jengibre con Decoración Real</li>
+                                <li>Estrellas de Canela y Azúcar</li>
+                                <li>Alfajores Navideños con Relleno de Dulce de Leche</li>
+                                <li>Galletas de Chocolate con Chips de Menta</li>
+                                <li>Galletas de Azúcar con Formas Navideñas</li>
+                                <li>Galletas de Avena y Arándanos Secos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="border border-green-700 rounded-lg bg-green-900 bg-opacity-60 backdrop-blur-sm">
+                    <button class="accordion-btn w-full px-6 py-4 text-left focus:outline-none flex justify-between items-center hover:bg-green-800 transition rounded-lg">
+                        <span class="font-bold text-lg text-white">🍰 Capítulo 2: Pasteles y Tartas</span>
+                        <span class="transform transition-transform text-gold">▼</span>
+                    </button>
+                    <div class="accordion-content bg-green-950">
+                        <div class="px-6 py-4 text-gray-200 border-t border-green-800">
+                            <ul class="list-disc pl-5 space-y-2 marker:text-gold">
+                                <li>Pastel de Frutas Clásico con un Toque Navideño</li>
+                                <li>Tarta de Manzana y Caramelo</li>
+                                <li>Pastel de Chocolate y Nueces</li>
+                                <li>Tarta de Queso con Fresas</li>
+                                <li>Bizcocho de Vainilla con Crema de Frambuesa</li>
+                                <li>Tarta de Limón con Merengue Decorativo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Item 4 -->
+                 <div class="border border-green-700 rounded-lg bg-green-900 bg-opacity-60 backdrop-blur-sm">
+                    <button class="accordion-btn w-full px-6 py-4 text-left focus:outline-none flex justify-between items-center hover:bg-green-800 transition rounded-lg">
+                        <span class="font-bold text-lg text-white">🍫 Capítulo 3: Postres de Chocolate</span>
+                        <span class="transform transition-transform text-gold">▼</span>
+                    </button>
+                    <div class="accordion-content bg-green-950">
+                        <div class="px-6 py-4 text-gray-200 border-t border-green-800">
+                            <ul class="list-disc pl-5 space-y-2 marker:text-gold">
+                                <li>Trufas de Chocolate y Frambuesa</li>
+                                <li>Bombones Rellenos de Ganache de Avellanas</li>
+                                <li>Brownies de Chocolate con Crema de Menta</li>
+                                <li>Fondue de Chocolate</li>
+                                <li>Mini Tartaletas de Chocolate</li>
+                                <li>Tarta de Chocolate Blanco con Frutos Rojos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Item 5 -->
+                 <div class="border border-green-700 rounded-lg bg-green-900 bg-opacity-60 backdrop-blur-sm">
+                    <button class="accordion-btn w-full px-6 py-4 text-left focus:outline-none flex justify-between items-center hover:bg-green-800 transition rounded-lg">
+                        <span class="font-bold text-lg text-white">🍞 Capítulo 4: Panes y Panettones</span>
+                        <span class="transform transition-transform text-gold">▼</span>
+                    </button>
+                    <div class="accordion-content bg-green-950">
+                        <div class="px-6 py-4 text-gray-200 border-t border-green-800">
+                            <ul class="list-disc pl-5 space-y-2 marker:text-gold">
+                                <li>Pan de Calabaza con Nueces y Pasas</li>
+                                <li>Pan de Jengibre y Miel</li>
+                                <li>Panettone Tradicional</li>
+                                <li>Bollos de Canela y Nuez Moscada</li>
+                                <li>Pan de Plátano con Chispas de Chocolate</li>
+                                <li>Rosca de Reyes</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                 <!-- Item 6 -->
+                 <div class="border border-green-700 rounded-lg bg-green-900 bg-opacity-60 backdrop-blur-sm">
+                    <button class="accordion-btn w-full px-6 py-4 text-left focus:outline-none flex justify-between items-center hover:bg-green-800 transition rounded-lg">
+                        <span class="font-bold text-lg text-white">☕ Capítulo 5: Bebidas Calientes</span>
+                        <span class="transform transition-transform text-gold">▼</span>
+                    </button>
+                    <div class="accordion-content bg-green-950">
+                        <div class="px-6 py-4 text-gray-200 border-t border-green-800">
+                            <ul class="list-disc pl-5 space-y-2 marker:text-gold">
+                                <li>Chocolate Caliente Especiado</li>
+                                <li>Ponche Navideño</li>
+                                <li>Café Mocha con Crema</li>
+                                <li>Té de Manzana y Canela</li>
+                                <li>Ponche de Huevo</li>
+                                <li>Capuchino de Vainilla</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Item 7 -->
+                 <div class="border border-green-700 rounded-lg bg-green-900 bg-opacity-60 backdrop-blur-sm">
+                    <button class="accordion-btn w-full px-6 py-4 text-left focus:outline-none flex justify-between items-center hover:bg-green-800 transition rounded-lg">
+                        <span class="font-bold text-lg text-white">🎨 Capítulo 6: Decoración Creativa</span>
+                        <span class="transform transition-transform text-gold">▼</span>
+                    </button>
+                    <div class="accordion-content bg-green-950">
+                        <div class="px-6 py-4 text-gray-200 border-t border-green-800">
+                            <ul class="list-disc pl-5 space-y-2 marker:text-gold">
+                                <li>Glaseado Real</li>
+                                <li>Ideas para Decorar Tartas</li>
+                                <li>Presentación Atractiva</li>
+                                <li>Envolver Regalos Comestibles</li>
+                                <li>Decoración de Mesa</li>
+                                <li>Adornos Comestibles</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="text-center mt-6 text-gold font-bold font-script text-2xl">👉 y mucho más...</div>
+        </div>
+    </section>
+
+    <!-- Bonos -->
+    <section class="py-16 bg-white bg-[url('https://www.transparenttextures.com/patterns/stardust.png')]">
+        <div class="container mx-auto px-4 text-center max-w-5xl">
+            <h2 class="text-4xl font-extrabold text-christmas-red mb-2 drop-shadow-sm">¡ESPERA, ESPERA!</h2>
+            <p class="text-xl mb-12 text-gray-700 font-semibold">ACCEDE AHORA Y CON TU COMPRA RECIBIRÁS LOS SIGUIENTES BONUS <span class="text-christmas-green font-bold">GRATIS</span></p>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Bono 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100 flex flex-col items-center transform hover:-translate-y-1 transition duration-300">
+
+    <h3 class="text-xl font-bold mb-2 text-christmas-green-dark">
+        BONUS #1: Actividades para Niños
+    </h3>
+
+    <div class="w-full h-48 mb-4 rounded-lg overflow-hidden border border-gray-200 bg-white flex items-center justify-center">
+        <img src="bonus1.png" alt="Bonus actividades" class="w-auto h-full object-contain">
+    </div>
+
+    <p class="text-sm mb-2">Mantén a los pequeños ocupados y felices.</p>
+
+    <p class="font-bold text-red-400 line-through text-sm">Valorizado en $19</p>
+
+    <p class="font-extrabold text-christmas-green text-lg">¡Ahora GRATIS!</p>
+
+</div>
+
+                <!-- Bono 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-green-100 flex flex-col items-center transform hover:-translate-y-1 transition duration-300">
+
+    <h3 class="text-xl font-bold mb-2 text-christmas-green-dark">
+        BONUS #2: Menú Navideño Extra
+    </h3>
+
+    <div class="w-full h-48 mb-4 rounded-lg overflow-hidden border border-gray-200 bg-white flex items-center justify-center">
+        <img src="BONO 3.png" alt="Menú Navideño Extra" class="w-auto h-full object-contain">
+    </div>
+
+    <p class="text-sm mb-2">
+        Añade más variedad a tu menú navideño.
+    </p>
+
+    <p class="font-bold text-red-400 line-through text-sm">
+        Valorizado en $22
+    </p>
+
+    <p class="font-extrabold text-christmas-green text-lg">
+        ¡Ahora GRATIS!
+    </p>
+
+</div>
+
+
+                <!-- Bono 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-red-100 flex flex-col items-center transform hover:-translate-y-1 transition duration-300">
+
+    <h3 class="text-xl font-bold mb-2 text-christmas-green-dark">
+        BONUS #3: Planificación de Eventos
+    </h3>
+
+    <div class="w-full h-48 mb-4 rounded-lg overflow-hidden border border-gray-200 bg-white flex items-center justify-center">
+        <img src="bonus 3.png" alt="Planificación de Eventos" class="w-auto h-full object-contain">
+    </div>
+
+    <p class="text-sm mb-2">
+        Consejos de planificación y decoración.
+    </p>
+
+    <p class="font-bold text-red-400 line-through text-sm">
+        Valorizado en $15
+    </p>
+
+    <p class="font-extrabold text-christmas-green text-lg">
+        ¡Ahora GRATIS!
+    </p>
+
+</div>
+
+
+                <!-- Bono 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-lg border border-green-100 flex flex-col items-center transform hover:-translate-y-1 transition duration-300">
+
+    <h3 class="text-xl font-bold mb-2 text-christmas-green-dark">
+        BONUS #4: Grupo Exclusivo
+    </h3>
+
+    <div class="w-full h-48 mb-4 rounded-lg overflow-hidden border border-gray-200 bg-white flex items-center justify-center">
+        <img src="bonus 4.png" alt="Grupo Exclusivo" class="w-auto h-full object-contain">
+    </div>
+
+    <p class="text-sm mb-2">
+        Recibe apoyo directo de especialistas.
+    </p>
+
+    <p class="font-bold text-red-400 line-through text-sm">
+        Valorizado en $30
+    </p>
+
+    <p class="font-extrabold text-christmas-green text-lg">
+        ¡Ahora GRATIS!
+    </p>
+    </div> 
+  </div> 
+</div> 
+</section>
+
+
+
+    <!-- Oferta Final -->
+<section class="py-16 bg-gradient-to-b from-red-50 to-white">
+    <div class="container mx-auto px-4 text-center max-w-4xl">
+
+        <h2 class="text-2xl font-bold mb-8 text-christmas-green-dark">
+            Por tiempo LIMITADO, lleva el Recetario de 500 Recetas Navideñas y recibe TODOS los bonos a un precio de PROMOCIÓN
+        </h2>
+
+        <!-- Contenedor principal -->
+        <div class="flex flex-col md:flex-row justify-center items-center gap-8 mb-10">
+
+            <!-- Contenedor SOLO para la imagen y el badge -->
+            <div class="relative inline-block">
+                <img src="final.jpg" alt="Imagen oferta final" class="w-auto max-h-96 object-contain">
+
+                <!-- Badge -->
+                <div class="absolute -top-2 -right-2 bg-christmas-red text-white font-extrabold rounded-full 
+                            p-4 w-24 h-24 flex items-center justify-center transform rotate-12 shadow-xl 
+                            border-4 border-white dashed-border">
+                    <div>
+                        <span class="block text-xl">50%</span>
+                        <span class="block text-xs">OFF</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+       <!-- Precio Navideño -->
+<div class="relative bg-white p-8 rounded-2xl inline-block mb-10 shadow-[0_0_25px_rgba(0,0,0,0.15)] border-4 border-red-200">
+
+    <!-- Decoración superior -->
+    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-christmas-red text-white text-xs font-bold px-4 py-1 rounded-full shadow-md tracking-wider">
+        🎄 OFERTA NAVIDEÑA 🎁
+    </div>
+
+    <!-- Precio tachado -->
+    <p class="text-gray-400 line-through text-xl mt-4">
+        Precio Regular: $29 USD
+    </p>
+
+    <!-- Precio actual -->
+    <p class="text-red-600 font-extrabold text-6xl my-3 drop-shadow-sm">
+        $9.90 USD
+    </p>
+
+    <!-- Pago en moneda local -->
+    <p class="text-xs text-christmas-green uppercase tracking-widest font-bold">
+        El pago aparecerá en tu moneda local
+    </p>
+
+    <!-- Decoración inferior -->
+    <div class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 flex gap-2">
+        <span class="text-yellow-400 text-xl">⭐</span>
+        <span class="text-yellow-400 text-xl">⭐</span>
+        <span class="text-yellow-400 text-xl">⭐</span>
+    </div>
+</div>
+
+
+        <!-- Sellos de confianza -->
+        <div class="flex flex-col items-center gap-4 mb-8">
+            <img src="sello2.png" alt="Sellos de seguridad" class="w-auto max-h-20 object-contain">
+            <img src="Metodos-de-pago-incredible-peru-travel.png" alt="Métodos de pago" class="w-auto max-h-16 object-contain">
+        </div>
+
+        <!-- Botón -->
+        <div>
+            <a href="https://go.hotmart.com/D103324367V?ap=940e"
+                class="bg-christmas-red hover:bg-white hover:text-christmas-red text-white border-4 border-white ring-4 ring-green-900 font-extrabold py-5 px-12 rounded-full text-2xl shadow-[0_10px_20px_rgba(0,0,0,0.5)] transform hover:scale-105 transition duration-300 inline-block w-full md:w-auto animate-pulse">
+                🎅 ¡DESCARGAR AHORA!
+            </a>
+        </div>
+
+        <!-- Texto pequeño debajo -->
+        <p class="text-yellow-400 font-bold text-xs mt-6">
+            EL PAGO APARECERÁ EN TU MONEDA LOCAL
+        </p>
+
+    </div>
+</section>
+
+    <!-- FAQ -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center mb-10 text-christmas-green-dark">Preguntas más frecuentes</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="border-b border-gray-200 pb-2">
+                    <button class="accordion-btn w-full py-4 text-left focus:outline-none flex justify-between items-center group">
+                        <span class="font-bold text-lg text-gray-800 group-hover:text-christmas-red transition">¿Cuáles son las ventajas de "Repostería Navideña"?</span>
+                        <span class="transform transition-transform text-christmas-red text-xl font-bold">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="py-2 text-gray-600">"Repostería Navideña" no es solo un libro de recetas, es una experiencia completa. Descubrirás una amplia variedad de recetas deliciosas, consejos profesionales y trucos de decoración creativa.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="border-b border-gray-200 pb-2">
+                    <button class="accordion-btn w-full py-4 text-left focus:outline-none flex justify-between items-center group">
+                        <span class="font-bold text-lg text-gray-800 group-hover:text-christmas-red transition">¿Qué incluye la oferta de descuento?</span>
+                        <span class="transform transition-transform text-christmas-red text-xl font-bold">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="py-2 text-gray-600">La oferta especial te permite obtener "Repostería Navideña" a tan solo $14.5 en lugar de $29 por tiempo limitado.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="border-b border-gray-200 pb-2">
+                    <button class="accordion-btn w-full py-4 text-left focus:outline-none flex justify-between items-center group">
+                        <span class="font-bold text-lg text-gray-800 group-hover:text-christmas-red transition">¿Cómo funciona la garantía de 7 días?</span>
+                        <span class="transform transition-transform text-christmas-red text-xl font-bold">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="py-2 text-gray-600">Ofrecemos una garantía de devolución del dinero durante los primeros 7 días. Si no estás satisfecho/a, contáctanos y te reembolsaremos el 100%.</p>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="border-b border-gray-200 pb-2">
+                    <button class="accordion-btn w-full py-4 text-left focus:outline-none flex justify-between items-center group">
+                        <span class="font-bold text-lg text-gray-800 group-hover:text-christmas-red transition">¿Cómo accedo a mi copia?</span>
+                        <span class="transform transition-transform text-christmas-red text-xl font-bold">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="py-2 text-gray-600">Después de la compra, recibirás instrucciones por correo. El acceso es de por vida.</p>
+                    </div>
+                </div>
+
+                 <!-- FAQ 5 -->
+                 <div class="border-b border-gray-200 pb-2">
+                    <button class="accordion-btn w-full py-4 text-left focus:outline-none flex justify-between items-center group">
+                        <span class="font-bold text-lg text-gray-800 group-hover:text-christmas-red transition">¿El pago es seguro?</span>
+                        <span class="transform transition-transform text-christmas-red text-xl font-bold">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="py-2 text-gray-600">Totalmente. Usamos Hotmart, la compañía de productos digitales más grande de habla hispana, que asegura tu pago y tu dinero.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Garantía -->
+<section class="py-16 bg-christmas-green-dark text-white text-center border-t-8 border-gold">
+    <div class="container mx-auto px-4 max-w-2xl">
+
+        <!-- Imagen de Garantía -->
+        <div class="mx-auto w-48 h-48 bg-white mb-6 flex items-center justify-center rounded-full border-4 border-gold shadow-2xl overflow-hidden">
+            <img src="selo-garantia-7dias.jpg" alt="Garantía" class="w-auto h-full object-contain">
+        </div>
+            <h2 class="text-2xl font-bold mb-8">COMPRA 100% SEGURA Y SIN RIESGOS</h2>
+            <!-- Botón Garantía -->
+            <a href="https://go.hotmart.com/D103324367V?ap=940e" class="bg-christmas-red hover:bg-white hover:text-black text-white border-4 border-white ring-4 ring-red-800 font-extrabold py-4 px-10 rounded-full text-xl inline-block transform hover:scale-105 transition duration-300 shadow-lg">
+                ¡DESCARGAR CON GARANTÍA!
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Logos -->
+<footer class="py-8 bg-gray-900 border-t border-gray-800">
+    <div class="container mx-auto px-4 flex justify-center">
+        <div class="h-14 w-full max-w-md bg-white flex items-center justify-center text-gray-500 rounded p-2">
+
+            <!-- 👉 AQUÍ VA TU LOGO -->
+            <img src="cbdigital.png" alt="Logo" class="h-full object-contain">
+
+        </div>
+    </div>
+
+    <p class="text-center text-gray-500 text-xs mt-4">
+        Todos los derechos reservados 2024.
+    </p>
+</footer>
+
+    <!-- Scripts para funcionalidad -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            
+            // --- Lógica del Acordeón ---
+            const accordions = document.querySelectorAll('.accordion-btn');
+            accordions.forEach(acc => {
+                acc.addEventListener('click', function() {
+                    this.classList.toggle('active');
+                    const content = this.nextElementSibling;
+                    const icon = this.querySelector('span:last-child');
+                    
+                    if (content.style.maxHeight) {
+                        content.style.maxHeight = null;
+                        content.classList.remove('active');
+                        if(icon) icon.style.transform = 'rotate(0deg)';
+                        if(icon && icon.textContent === '+') icon.textContent = '+'; // FAQ icon
+                    } else {
+                        content.style.maxHeight = content.scrollHeight + "px";
+                        content.classList.add('active');
+                        if(icon) icon.style.transform = 'rotate(180deg)';
+                         if(icon && icon.textContent === '+') icon.textContent = '-'; // FAQ icon
+                    }
+                });
+            });
+
+            // --- Lógica del Slider ---
+            const slider = document.getElementById('slider');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            
+            if (slider && prevBtn && nextBtn) {
+                nextBtn.addEventListener('click', () => {
+                    slider.scrollBy({ left: 300, behavior: 'smooth' });
+                });
+
+                prevBtn.addEventListener('click', () => {
+                    slider.scrollBy({ left: -300, behavior: 'smooth' });
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>
